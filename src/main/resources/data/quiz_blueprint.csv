@@ -1,0 +1,50 @@
+career_track,skill,question_count
+Cybersecurity,Cybersecurity Fundamentals,4
+Cybersecurity,Networking,4
+Cybersecurity,Linux,3
+Cybersecurity,Python,3
+Cybersecurity,Web Security,3
+Cybersecurity,Cryptography,3
+AI / Machine Learning,Python,4
+AI / Machine Learning,Machine Learning,4
+AI / Machine Learning,Deep Learning,4
+AI / Machine Learning,Statistics,4
+AI / Machine Learning,Data Preprocessing,4
+AI Security,Cybersecurity Fundamentals,3
+AI Security,Networking,2
+AI Security,Linux,2
+AI Security,Python,2
+AI Security,Machine Learning,4
+AI Security,Deep Learning,3
+AI Security,Adversarial Machine Learning,2
+AI Security,AI Model / Data Security,2
+Quantum Computing,Linear Algebra,3
+Quantum Computing,Probability,2
+Quantum Computing,Quantum Mechanics Fundamentals,2
+Quantum Computing,Qubits and Quantum Gates,4
+Quantum Computing,Quantum Circuits,3
+Quantum Computing,Quantum Algorithms,4
+Quantum Computing,Python,2
+Software Engineering,Programming Fundamentals,4
+Software Engineering,Data Structures and Algorithms,4
+Software Engineering,Object-Oriented Programming,4
+Software Engineering,Databases / SQL,4
+Software Engineering,Git / Version Control,4
+Data Science,Python,3
+Data Science,Statistics,4
+Data Science,Probability,3
+Data Science,SQL,3
+Data Science,Machine Learning,4
+Data Science,Data Visualization,3
+Cloud / DevOps,Linux,4
+Cloud / DevOps,Networking,4
+Cloud / DevOps,Cloud Fundamentals,4
+Cloud / DevOps,Containers / Docker,3
+Cloud / DevOps,CI/CD,3
+Cloud / DevOps,Git / Version Control,2
+Web Development,HTML,3
+Web Development,CSS,3
+Web Development,JavaScript,5
+Web Development,HTTP/HTTPS,3
+Web Development,Databases / SQL,3
+Web Development,Web Security,3

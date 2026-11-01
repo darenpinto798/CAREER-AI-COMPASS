@@ -1,0 +1,50 @@
+career_track,skill,weight
+Cybersecurity,Cybersecurity Fundamentals,0.1667
+Cybersecurity,Networking,0.1667
+Cybersecurity,Linux,0.1667
+Cybersecurity,Python,0.1667
+Cybersecurity,Web Security,0.1667
+Cybersecurity,Cryptography,0.1667
+AI / Machine Learning,Python,0.2
+AI / Machine Learning,Machine Learning,0.2
+AI / Machine Learning,Deep Learning,0.2
+AI / Machine Learning,Statistics,0.2
+AI / Machine Learning,Data Preprocessing,0.2
+AI Security,Cybersecurity Fundamentals,0.125
+AI Security,Networking,0.125
+AI Security,Linux,0.125
+AI Security,Python,0.125
+AI Security,Machine Learning,0.125
+AI Security,Deep Learning,0.125
+AI Security,Adversarial Machine Learning,0.125
+AI Security,AI Model / Data Security,0.125
+Quantum Computing,Linear Algebra,0.1429
+Quantum Computing,Probability,0.1429
+Quantum Computing,Quantum Mechanics Fundamentals,0.1429
+Quantum Computing,Qubits and Quantum Gates,0.1429
+Quantum Computing,Quantum Circuits,0.1429
+Quantum Computing,Quantum Algorithms,0.1429
+Quantum Computing,Python,0.1429
+Software Engineering,Programming Fundamentals,0.2
+Software Engineering,Data Structures and Algorithms,0.2
+Software Engineering,Object-Oriented Programming,0.2
+Software Engineering,Databases / SQL,0.2
+Software Engineering,Git / Version Control,0.2
+Data Science,Python,0.1667
+Data Science,Statistics,0.1667
+Data Science,Probability,0.1667
+Data Science,SQL,0.1667
+Data Science,Machine Learning,0.1667
+Data Science,Data Visualization,0.1667
+Cloud / DevOps,Linux,0.1667
+Cloud / DevOps,Networking,0.1667
+Cloud / DevOps,Cloud Fundamentals,0.1667
+Cloud / DevOps,Containers / Docker,0.1667
+Cloud / DevOps,CI/CD,0.1667
+Cloud / DevOps,Git / Version Control,0.1667
+Web Development,HTML,0.1667
+Web Development,CSS,0.1667
+Web Development,JavaScript,0.1667
+Web Development,HTTP/HTTPS,0.1667
+Web Development,Databases / SQL,0.1667
+Web Development,Web Security,0.1667

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<ScrollPane fitToWidth="true" styleClass="screen-scroll-pane" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.careercompass.controller.QuizResultsController">
+   <content>
+      <VBox alignment="TOP_CENTER" spacing="22.0" styleClass="screen-content">
+         <padding>
+            <Insets bottom="36.0" left="48.0" right="48.0" top="24.0" />
+         </padding>
+         <children>
+            <!-- Header Section -->
+            <VBox alignment="CENTER" spacing="6.0" styleClass="header-box">
+               <children>
+                  <Label styleClass="step-badge" text="STEP 3 OF 5 • DEMONSTRATED SKILL BREAKDOWN" />
+                  <Label styleClass="screen-title" text="Assessment Results &amp; Skill Breakdown" />
+                  <Label fx:id="candidateSubtitleLabel" styleClass="screen-subtitle" text="Demonstrated competence across evaluated competency areas." />
+               </children>
+            </VBox>
+
+            <!-- Results Summary Card -->
+            <VBox maxWidth="820.0" spacing="20.0" styleClass="card-pane">
+               <padding>
+                  <Insets bottom="28.0" left="32.0" right="32.0" top="28.0" />
+               </padding>
+               <children>
+                  <!-- Performance Header Row -->
+                  <HBox alignment="CENTER_LEFT" spacing="20.0">
+                     <children>
+                        <VBox spacing="4.0" HBox.hgrow="ALWAYS">
+                           <children>
+                              <Label styleClass="kpi-label" text="YOUR SELECTED INTEREST" />
+                              <Label fx:id="selectedInterestLabel" styleClass="card-section-title" text="Cybersecurity" />
+                           </children>
+                        </VBox>
+
+                        <VBox alignment="CENTER" spacing="2.0" styleClass="kpi-card">
+                           <padding>
+                              <Insets bottom="12.0" left="24.0" right="24.0" top="12.0" />
+                           </padding>
+                           <children>
+                              <Label styleClass="kpi-label" text="ASSESSMENT PERFORMANCE" />
+                              <Label fx:id="overallScorePercentageLabel" styleClass="kpi-number-accent" text="80%" />
+                              <Label fx:id="correctRatioLabel" styleClass="level-sub-label" text="16 / 20 Correct" />
+                           </children>
+                        </VBox>
+
+                        <VBox alignment="CENTER_RIGHT" spacing="4.0">
+                           <children>
+                              <Label fx:id="performanceTierBadge" styleClass="tier-badge" text="Strong Demonstrated Competency" />
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+
+                  <!-- Demonstrated Skill Performance List -->
+                  <VBox spacing="10.0">
+                     <children>
+                        <HBox alignment="CENTER_LEFT">
+                           <children>
+                              <Label styleClass="card-section-title" text="Demonstrated Skill Performance" />
+                              <HBox HBox.hgrow="ALWAYS" />
+                              <Label styleClass="subtle-badge" text="Classification: Strong (80%+) • Developing (60-79%) • Needs Improvement (&lt;60%)" />
+                           </children>
+                        </HBox>
+                        <VBox fx:id="skillsBreakdownContainer" spacing="10.0" />
+                     </children>
+                  </VBox>
+
+                  <!-- AI Insight Disclaimer -->
+                  <HBox alignment="CENTER_LEFT" spacing="14.0" styleClass="info-banner">
+                     <padding>
+                        <Insets bottom="14.0" left="16.0" right="16.0" top="14.0" />
+                     </padding>
+                     <children>
+                        <Label styleClass="info-banner-icon" text="🎯" />
+                        <VBox spacing="2.0">
+                           <children>
+                              <Label styleClass="info-banner-title" text="Objective Competency Insight" />
+                              <Label fx:id="alignmentSummaryLabel" styleClass="info-banner-text" text="Your current demonstrated skill profile aligns strongly with Cybersecurity." wrapText="true" />
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+
+                  <!-- Bottom Actions -->
+                  <HBox alignment="CENTER_RIGHT" spacing="16.0">
+                     <children>
+                        <Button onAction="#handleRetakeQuiz" styleClass="btn-secondary" text="↺ Retake Assessment Quiz" />
+                        <HBox HBox.hgrow="ALWAYS" />
+                        <Button onAction="#handleViewCareerFit" styleClass="btn-primary" text="View Career Fit &amp; Cross-Career Ranking  →" />
+                     </children>
+                     <VBox.margin>
+                        <Insets top="8.0" />
+                     </VBox.margin>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </content>
+</ScrollPane>

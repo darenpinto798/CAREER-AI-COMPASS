@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<ScrollPane fitToWidth="true" styleClass="screen-scroll-pane" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.careercompass.controller.SkillAssessmentController">
+   <content>
+      <VBox alignment="TOP_CENTER" spacing="24.0" styleClass="screen-content">
+         <padding>
+            <Insets bottom="40.0" left="48.0" right="48.0" top="32.0" />
+         </padding>
+         <children>
+            <!-- Header Section -->
+            <VBox alignment="CENTER" spacing="8.0" styleClass="header-box">
+               <children>
+                  <Label styleClass="step-badge" text="STEP 2 OF 6 • SELF-EVALUATION" />
+                  <Label fx:id="careerHeaderLabel" styleClass="screen-title" text="Skill Assessment" />
+                  <Label fx:id="assessmentSubLabel" styleClass="screen-subtitle" text="Rate your confidence and hands-on experience across critical competency areas." />
+               </children>
+            </VBox>
+
+            <!-- Assessment Container Card -->
+            <VBox maxWidth="820.0" spacing="20.0" styleClass="card-pane">
+               <padding>
+                  <Insets bottom="28.0" left="32.0" right="32.0" top="28.0" />
+               </padding>
+               <children>
+                  <HBox alignment="CENTER_LEFT" spacing="12.0">
+                     <children>
+                        <Label styleClass="card-section-title" text="Core Technical &amp; Domain Competencies" />
+                        <HBox HBox.hgrow="ALWAYS" />
+                        <Label styleClass="subtle-badge" text="Scale: 1 (Novice) → 5 (Expert)" />
+                     </children>
+                  </HBox>
+
+                  <!-- Dynamic Skills Container -->
+                  <VBox fx:id="skillsContainer" spacing="16.0" />
+
+                  <!-- Navigation Buttons -->
+                  <HBox alignment="CENTER_RIGHT" spacing="16.0">
+                     <children>
+                        <Button onAction="#handleBack" styleClass="btn-secondary" text="← Back to Profile" />
+                        <HBox HBox.hgrow="ALWAYS" />
+                        <Button onAction="#handleSubmit" styleClass="btn-primary" text="Submit Assessment  →" />
+                     </children>
+                     <VBox.margin>
+                        <Insets top="16.0" />
+                     </VBox.margin>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </content>
+</ScrollPane>

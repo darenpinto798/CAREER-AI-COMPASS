@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<ScrollPane fitToWidth="true" styleClass="screen-scroll-pane" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.careercompass.controller.RoadmapController">
+   <content>
+      <VBox alignment="TOP_CENTER" spacing="22.0" styleClass="screen-content">
+         <padding>
+            <Insets bottom="48.0" left="48.0" right="48.0" top="24.0" />
+         </padding>
+         <children>
+            <!-- Header Section -->
+            <VBox alignment="CENTER" spacing="6.0" styleClass="header-box">
+               <children>
+                  <Label styleClass="step-badge" text="STEP 5 OF 5 • PERSONALIZED LEARNING ROADMAP" />
+                  <Label styleClass="screen-title" text="Your Personalized Roadmap" />
+                  <Label fx:id="roadmapSubtitleLabel" styleClass="screen-subtitle" text="Your roadmap is based on your assessment results and focuses on the skills where you have the largest gaps." wrapText="true" />
+               </children>
+            </VBox>
+
+            <!-- Main Content Card -->
+            <VBox maxWidth="880.0" spacing="24.0" styleClass="card-pane">
+               <padding>
+                  <Insets bottom="32.0" left="32.0" right="32.0" top="28.0" />
+               </padding>
+               <children>
+                  <!-- Target Career Banner & Summary -->
+                  <VBox spacing="14.0" styleClass="summary-quote-box">
+                     <padding>
+                        <Insets bottom="18.0" left="22.0" right="22.0" top="18.0" />
+                     </padding>
+                     <children>
+                        <HBox alignment="CENTER_LEFT" spacing="12.0">
+                           <children>
+                              <VBox spacing="2.0">
+                                 <children>
+                                    <Label styleClass="subtle-badge" text="TARGET CAREER" />
+                                    <Label fx:id="targetCareerLabel" styleClass="card-section-title" text="Cybersecurity" />
+                                 </children>
+                              </VBox>
+                              <HBox HBox.hgrow="ALWAYS" />
+                              <Label fx:id="careerFitBadge" styleClass="tier-badge" text="82% Fit Match" />
+                              <Label fx:id="durationBadge" styleClass="category-badge" text="⏱ 4 Weeks Total Duration" />
+                           </children>
+                        </HBox>
+                        <Label fx:id="personalizationSummaryLabel" styleClass="summary-quote-text" text="Your roadmap is based on your assessment results and focuses on the skills where you have the largest gaps. Mastered competencies are excluded to accelerate your timeline." wrapText="true" />
+                        
+                        <!-- Metric Summary Pills -->
+                        <HBox alignment="CENTER" spacing="16.0">
+                           <children>
+                              <HBox alignment="CENTER" spacing="8.0" styleClass="summary-stat-box" HBox.hgrow="ALWAYS">
+                                 <children>
+                                    <Label fx:id="assessedCountLabel" styleClass="summary-stat-number" text="6" />
+                                    <VBox alignment="CENTER_LEFT">
+                                       <children>
+                                          <Label styleClass="summary-stat-label" text="Assessed Skills" />
+                                          <Label styleClass="legend-item" text="Evaluated via Quiz" />
+                                       </children>
+                                    </VBox>
+                                 </children>
+                              </HBox>
+                              <HBox alignment="CENTER" spacing="8.0" styleClass="summary-stat-box" HBox.hgrow="ALWAYS">
+                                 <children>
+                                    <Label fx:id="masteredCountLabel" styleClass="summary-stat-number" text="5" style="-fx-text-fill: #2E7D32;" />
+                                    <VBox alignment="CENTER_LEFT">
+                                       <children>
+                                          <Label styleClass="summary-stat-label" text="Mastered / Strong" />
+                                          <Label styleClass="legend-item" text="Score >= Target" />
+                                       </children>
+                                    </VBox>
+                                 </children>
+                              </HBox>
+                              <HBox alignment="CENTER" spacing="8.0" styleClass="summary-stat-box" HBox.hgrow="ALWAYS">
+                                 <children>
+                                    <Label fx:id="gapCountLabel" styleClass="summary-stat-number" text="1" style="-fx-text-fill: #D84315;" />
+                                    <VBox alignment="CENTER_LEFT">
+                                       <children>
+                                          <Label styleClass="summary-stat-label" text="Learning Gaps" />
+                                          <Label styleClass="legend-item" text="Included in Roadmap" />
+                                       </children>
+                                    </VBox>
+                                 </children>
+                              </HBox>
+                           </children>
+                           <VBox.margin>
+                              <Insets top="4.0" />
+                           </VBox.margin>
+                        </HBox>
+                     </children>
+                  </VBox>
+
+                  <!-- In-App Weekly Assessment Reminder Banner -->
+                  <VBox fx:id="weeklyReminderContainer" spacing="10.0" />
+
+                  <!-- Section 1: Skill Profile Breakdown -->
+                  <VBox spacing="12.0">
+                     <children>
+                        <HBox alignment="CENTER_LEFT">
+                           <children>
+                              <Label styleClass="card-section-title" text="📊 Skill Profile &amp; Benchmark Comparison" />
+                              <HBox HBox.hgrow="ALWAYS" />
+                              <Label styleClass="subtle-badge" text="Assessed vs Target" />
+                           </children>
+                        </HBox>
+                        <Label styleClass="info-banner-text" text="Compare your demonstrated proficiency against the required career benchmarks. Status is determined by the size of your skill gap." wrapText="true" />
+                        <VBox fx:id="skillProfileContainer" spacing="10.0" />
+                     </children>
+                  </VBox>
+
+                  <!-- Section 2: Step-by-Step Personalized Roadmap -->
+                  <VBox spacing="14.0">
+                     <children>
+                        <HBox alignment="CENTER_LEFT">
+                           <children>
+                              <Label styleClass="card-section-title" text="🗺️ Step-by-Step Learning Pathway (By Stage &amp; Month)" />
+                              <HBox HBox.hgrow="ALWAYS" />
+                              <Label styleClass="subtle-badge" text="Chronological Sequence" />
+                           </children>
+                        </HBox>
+                        <Label styleClass="info-banner-text" text="Your curriculum is organized sequentially. Foundations and prerequisites are scheduled first, followed by intermediate and advanced applied milestones." wrapText="true" />
+                        <VBox fx:id="roadmapTimelineContainer" spacing="18.0" />
+                     </children>
+                  </VBox>
+
+                  <!-- Section 3: Mastered Competencies (Exemptions) -->
+                  <VBox fx:id="masteredExemptContainer" spacing="10.0" />
+
+                  <!-- Section 4: Recommended Courses -->
+                  <VBox spacing="14.0">
+                     <children>
+                        <HBox alignment="CENTER_LEFT">
+                           <children>
+                              <Label styleClass="card-section-title" text="📚 Skill-Aligned Course Recommendations" />
+                              <HBox HBox.hgrow="ALWAYS" />
+                              <Label styleClass="subtle-badge" text="Gap &amp; Level Prioritized" />
+                           </children>
+                        </HBox>
+                        <Label styleClass="info-banner-text" text="Courses dynamically selected and prioritized for your active roadmap skill and demonstrated gap severity." wrapText="true" />
+                        <VBox fx:id="coursesContainer" spacing="10.0" />
+                     </children>
+                  </VBox>
+
+                  <!-- Section 5: Target Industry Certifications -->
+                  <VBox spacing="14.0">
+                     <children>
+                        <HBox alignment="CENTER_LEFT">
+                           <children>
+                              <Label styleClass="card-section-title" text="🏆 Target Industry Certifications" />
+                              <HBox HBox.hgrow="ALWAYS" />
+                              <Label styleClass="subtle-badge" text="Career &amp; Credential Aligned" />
+                           </children>
+                        </HBox>
+                        <Label styleClass="info-banner-text" text="Industry certifications mapped to your target career and prioritized to formalize your verified skill mastery." wrapText="true" />
+                        <VBox fx:id="certificationsContainer" spacing="10.0" />
+                     </children>
+                  </VBox>
+
+                  <!-- Navigation Actions -->
+                  <HBox alignment="CENTER_RIGHT" spacing="14.0">
+                     <children>
+                        <Button onAction="#handleBack" styleClass="btn-secondary" text="← Back to Career Fit &amp; Rankings" />
+                        <Button onAction="#handleRetakeQuiz" styleClass="btn-secondary" text="↺ Retake Assessment Quiz" />
+                        <HBox HBox.hgrow="ALWAYS" />
+                        <Button onAction="#handleNewProfile" styleClass="btn-primary" text="Start New Assessment ↺" />
+                     </children>
+                     <VBox.margin>
+                        <Insets top="12.0" />
+                     </VBox.margin>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </content>
+</ScrollPane>

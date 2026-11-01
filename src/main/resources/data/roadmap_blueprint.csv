@@ -1,0 +1,50 @@
+career_track,skill,stage,prerequisites,target_score,base_priority,estimated_weeks,recommended_topics,milestone
+Cybersecurity,Cybersecurity Fundamentals,Foundation,,70,High,3,CIA triad; threat landscape; authentication; access control; security principles,Explain core security concepts and identify common threats
+Cybersecurity,Networking,Foundation,,70,High,4,OSI/TCP-IP; IPv4; subnetting; TCP/UDP; DNS; DHCP; routing; ports,Analyze basic network traffic and explain common protocols
+Cybersecurity,Linux,Foundation,,70,High,4,Filesystem; shell commands; users; permissions; processes; services; logs; basic hardening,Perform routine security tasks from a Linux terminal
+Cybersecurity,Python,Foundation,,65,Medium,4,Variables; functions; files; exceptions; modules; sockets; automation; parsing,Build a small security automation script
+Cybersecurity,Web Security,Intermediate,Networking; Cybersecurity Fundamentals,75,High,4,HTTP/HTTPS; cookies; sessions; authentication; input validation; OWASP basics,Identify and explain common web vulnerabilities in a safe lab
+Cybersecurity,Cryptography,Intermediate,Cybersecurity Fundamentals,70,Medium,3,Hashing; symmetric encryption; asymmetric encryption; digital signatures; TLS basics,Choose appropriate cryptographic primitives for common scenarios
+AI / Machine Learning,Python,Foundation,,70,High,4,NumPy; pandas; functions; modules; file handling; basic visualization,Build a small data-processing program in Python
+AI / Machine Learning,Statistics,Foundation,,70,High,4,Mean; variance; distributions; correlation; sampling; hypothesis basics,Interpret statistical measures used in ML
+AI / Machine Learning,Data Preprocessing,Foundation,Python; Statistics,70,High,3,Missing values; encoding; scaling; outliers; feature selection; train-test split,Prepare a clean dataset for model training
+AI / Machine Learning,Machine Learning,Intermediate,Python; Statistics; Data Preprocessing,75,High,5,Supervised learning; regression; classification; trees; KNN; clustering; evaluation,Train and evaluate an ML model on a real dataset
+AI / Machine Learning,Deep Learning,Advanced,Python; Machine Learning,75,Medium,5,Neural networks; backpropagation; activation functions; CNN basics; overfitting,Build and evaluate a small neural-network project
+AI Security,Cybersecurity Fundamentals,Foundation,,70,High,3,CIA triad; threat modeling; identity; access control; secure design,Explain security risks affecting AI systems
+AI Security,Networking,Foundation,,70,Medium,3,TCP/IP; DNS; HTTP/HTTPS; ports; network segmentation,Explain network attack surfaces around AI services
+AI Security,Linux,Foundation,,70,Medium,3,Shell; permissions; processes; services; logs; basic hardening,Secure and inspect a Linux environment hosting an AI service
+AI Security,Python,Foundation,,70,High,4,Python scripting; APIs; data handling; automation; secure coding basics,Automate a basic AI-security workflow
+AI Security,Machine Learning,Intermediate,Python; Statistics,75,High,4,Model training; classification; evaluation; feature engineering; model behavior,Explain how ML models behave and how they can fail
+AI Security,Deep Learning,Intermediate,Python; Machine Learning,75,Medium,4,Neural networks; embeddings; model inference; training pipeline basics,Explain attack surfaces in a neural-network pipeline
+AI Security,Adversarial Machine Learning,Advanced,Machine Learning; Deep Learning,80,High,5,Evasion; poisoning; adversarial examples; robustness; threat models,Analyze a controlled adversarial-ML scenario
+AI Security,AI Model / Data Security,Advanced,Cybersecurity Fundamentals; Machine Learning,80,High,5,Model access control; data poisoning; model theft; privacy; supply-chain risks,Design security controls for an AI application
+Quantum Computing,Linear Algebra,Foundation,,70,High,4,Vectors; matrices; complex numbers; inner products; eigenvalues,Perform basic linear-algebra operations used in quantum computing
+Quantum Computing,Probability,Foundation,,70,Medium,3,Probability spaces; conditional probability; distributions; measurement probability,Calculate basic quantum measurement probabilities
+Quantum Computing,Quantum Mechanics Fundamentals,Foundation,Linear Algebra; Probability,70,High,4,States; observables; measurement; superposition; uncertainty,Explain the physical intuition behind quantum states
+Quantum Computing,Qubits and Quantum Gates,Intermediate,Linear Algebra; Quantum Mechanics Fundamentals,75,High,4,Qubits; Bloch sphere; X/Y/Z; H; controlled gates; measurement,Construct and reason about basic gate operations
+Quantum Computing,Quantum Circuits,Intermediate,Qubits and Quantum Gates,75,High,4,Circuit notation; entanglement; CNOT; circuit composition; simulation,Build and simulate a basic quantum circuit
+Quantum Computing,Quantum Algorithms,Advanced,Quantum Circuits; Linear Algebra,80,High,5,Deutsch-Jozsa; Grover; phase estimation concepts; algorithmic speedup,Implement or simulate a basic quantum algorithm
+Quantum Computing,Python,Foundation,,65,Medium,4,Python basics; NumPy; scientific computing; quantum SDK concepts,Write a Python program that simulates a quantum workflow
+Software Engineering,Programming Fundamentals,Foundation,,70,High,4,Variables; control flow; functions; recursion; debugging; complexity basics,Write and debug structured programs
+Software Engineering,Data Structures and Algorithms,Foundation,Programming Fundamentals,75,High,6,Arrays; linked lists; stacks; queues; trees; hashing; searching; sorting,Solve standard DSA problems and analyze complexity
+Software Engineering,Object-Oriented Programming,Intermediate,Programming Fundamentals,70,High,4,Classes; objects; inheritance; polymorphism; abstraction; encapsulation,Design a small maintainable OOP application
+Software Engineering,Databases / SQL,Intermediate,Programming Fundamentals,70,High,4,Relational models; keys; joins; normalization; SQL queries; transactions,Design a database and write meaningful SQL queries
+Software Engineering,Git / Version Control,Foundation,,65,Medium,2,Repositories; commits; branches; merge; pull requests; conflict handling,Use Git for collaborative project development
+Data Science,Python,Foundation,,70,High,4,Python; NumPy; pandas; functions; files; visualization basics,Perform an end-to-end data analysis in Python
+Data Science,Statistics,Foundation,,75,High,4,Descriptive statistics; distributions; sampling; confidence intervals; hypothesis testing,Interpret statistical results from a dataset
+Data Science,Probability,Foundation,Statistics,70,Medium,3,Conditional probability; Bayes theorem; random variables; distributions,Solve probability problems relevant to data analysis
+Data Science,SQL,Foundation,,70,High,3,SELECT; filtering; joins; aggregation; subqueries; window functions basics,Query and summarize relational data
+Data Science,Machine Learning,Intermediate,Python; Statistics; Probability,75,High,5,Regression; classification; clustering; feature engineering; evaluation,Build and evaluate a predictive model
+Data Science,Data Visualization,Intermediate,Python; Statistics,70,Medium,3,Chart selection; distributions; trends; dashboards; storytelling,Create a clear analytical dashboard or report
+Cloud / DevOps,Linux,Foundation,,70,High,4,Shell; filesystem; permissions; processes; services; logs,Manage a Linux environment from the command line
+Cloud / DevOps,Networking,Foundation,,70,High,4,TCP/IP; DNS; HTTP/HTTPS; ports; routing; load balancing basics,Explain and troubleshoot basic application networking
+Cloud / DevOps,Cloud Fundamentals,Foundation,Linux; Networking,70,High,4,Compute; storage; databases; IAM; regions; scalability; shared responsibility,Deploy a basic application architecture in a cloud environment
+Cloud / DevOps,Containers / Docker,Intermediate,Linux; Networking,75,High,3,Images; containers; Dockerfiles; volumes; networks; registries,Containerize and run an application
+Cloud / DevOps,CI/CD,Intermediate,Git / Version Control; Containers / Docker,75,High,4,Pipelines; automated testing; builds; deployment; secrets; rollback,Create a basic CI/CD pipeline
+Cloud / DevOps,Git / Version Control,Foundation,,65,Medium,2,Commits; branches; merge; pull requests; tags; collaboration,Manage a project with a clean Git workflow
+Web Development,HTML,Foundation,,70,High,2,Semantic HTML; forms; links; media; accessibility basics,Build a structured accessible web page
+Web Development,CSS,Foundation,HTML,70,High,3,Selectors; box model; flexbox; grid; responsive design,Build a responsive multi-section page
+Web Development,JavaScript,Foundation,HTML; CSS,75,High,5,Variables; functions; arrays; objects; DOM; events; async basics,Build an interactive client-side web application
+Web Development,HTTP/HTTPS,Foundation,HTML; JavaScript,70,High,3,Requests; responses; methods; status codes; headers; cookies; TLS basics,Explain and inspect browser-server communication
+Web Development,Databases / SQL,Intermediate,JavaScript,70,Medium,4,Tables; keys; CRUD; joins; parameterized queries; transactions,Connect a web application to a relational database
+Web Development,Web Security,Intermediate,HTTP/HTTPS; Databases / SQL,75,High,4,Authentication; authorization; input validation; XSS; SQL injection; CSRF,Identify and mitigate common web vulnerabilities in a safe lab

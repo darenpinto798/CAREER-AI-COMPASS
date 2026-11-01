@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<ScrollPane fitToWidth="true" styleClass="screen-scroll-pane" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.careercompass.controller.CareerFitController">
+   <content>
+      <VBox alignment="TOP_CENTER" spacing="22.0" styleClass="screen-content">
+         <padding>
+            <Insets bottom="36.0" left="48.0" right="48.0" top="24.0" />
+         </padding>
+         <children>
+            <!-- Header Section -->
+            <VBox alignment="CENTER" spacing="6.0" styleClass="header-box">
+               <children>
+                  <Label styleClass="step-badge" text="STEP 4 OF 5 • CAREER FIT &amp; CROSS-CAREER RANKING" />
+                  <Label styleClass="screen-title" text="Career Fit Analysis &amp; Rankings" />
+                  <Label fx:id="candidateSubLabel" styleClass="screen-subtitle" text="Comparing your demonstrated skill profile across all 8 industry career tracks." />
+               </children>
+            </VBox>
+
+            <!-- Main Ranking Card -->
+            <VBox maxWidth="860.0" spacing="20.0" styleClass="card-pane">
+               <padding>
+                  <Insets bottom="28.0" left="32.0" right="32.0" top="28.0" />
+               </padding>
+               <children>
+                  <!-- Target Career Card Banner -->
+                  <VBox spacing="8.0" styleClass="summary-quote-box">
+                     <padding>
+                        <Insets bottom="16.0" left="20.0" right="20.0" top="16.0" />
+                     </padding>
+                     <children>
+                        <HBox alignment="CENTER_LEFT">
+                           <children>
+                              <Label fx:id="targetCareerTitleLabel" styleClass="card-section-title" text="Selected Interest: Cybersecurity" />
+                              <HBox HBox.hgrow="ALWAYS" />
+                              <Label fx:id="targetFitScoreLabel" styleClass="kpi-number-accent" text="82% Fit Match" />
+                           </children>
+                        </HBox>
+                        <Label fx:id="targetFitStatementLabel" styleClass="summary-quote-text" text="Your current demonstrated skill profile aligns strongly with Cybersecurity." wrapText="true" />
+                     </children>
+                  </VBox>
+
+                  <!-- Cross Career Rankings -->
+                  <VBox spacing="10.0">
+                     <children>
+                        <HBox alignment="CENTER_LEFT">
+                           <children>
+                              <Label styleClass="card-section-title" text="Cross-Career Track Rankings (All 8 Tracks)" />
+                              <HBox HBox.hgrow="ALWAYS" />
+                              <Label styleClass="subtle-badge" text="Weighted formula: SUM(skill score × career weight)" />
+                           </children>
+                        </HBox>
+                        <VBox fx:id="rankingContainer" spacing="10.0" />
+                     </children>
+                  </VBox>
+
+                  <!-- Objective Disclaimer -->
+                  <HBox alignment="CENTER_LEFT" spacing="14.0" styleClass="info-banner">
+                     <padding>
+                        <Insets bottom="12.0" left="16.0" right="16.0" top="12.0" />
+                     </padding>
+                     <children>
+                        <Label styleClass="info-banner-icon" text="ℹ️" />
+                        <VBox spacing="2.0">
+                           <children>
+                              <Label styleClass="info-banner-title" text="Methodology &amp; Unassessed Skill Handling" />
+                              <Label styleClass="info-banner-text" text="Rankings are based strictly on demonstrated quiz performance. Skills required by other tracks that were not part of this quiz are explicitly scored as 0% unverified proficiency to avoid ungrounded assumptions." wrapText="true" />
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+
+                  <!-- Navigation Actions -->
+                  <HBox alignment="CENTER_RIGHT" spacing="14.0">
+                     <children>
+                        <Button onAction="#handleNewProfile" styleClass="btn-secondary" text="↺ Change Career / New Profile" />
+                        <Button onAction="#handleRetakeQuiz" styleClass="btn-secondary" text="↺ Retake Assessment Quiz" />
+                        <HBox HBox.hgrow="ALWAYS" />
+                        <Button onAction="#handleBackToResults" styleClass="btn-secondary" text="← Back to Quiz Results" />
+                        <Button onAction="#handleViewRoadmap" styleClass="btn-primary" text="View My Personalized Roadmap →" />
+                     </children>
+                     <VBox.margin>
+                        <Insets top="8.0" />
+                     </VBox.margin>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </content>
+</ScrollPane>

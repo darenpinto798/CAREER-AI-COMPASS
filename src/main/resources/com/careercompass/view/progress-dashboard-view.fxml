@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<ScrollPane fitToWidth="true" styleClass="screen-scroll-pane" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.careercompass.controller.ProgressDashboardController">
+   <content>
+      <VBox alignment="TOP_CENTER" spacing="24.0" styleClass="screen-content">
+         <padding>
+            <Insets bottom="40.0" left="40.0" right="40.0" top="32.0" />
+         </padding>
+         <children>
+            <!-- Header Section -->
+            <VBox alignment="CENTER" spacing="8.0" styleClass="header-box">
+               <children>
+                  <Label styleClass="step-badge" text="STEP 6 OF 6 • CONTINUOUS MONITORING" />
+                  <Label styleClass="screen-title" text="Progress Tracking Dashboard" />
+                  <Label fx:id="studentHeaderLabel" styleClass="screen-subtitle" text="Performance Analytics &amp; Competency Trajectory" />
+               </children>
+            </VBox>
+
+            <!-- Metrics Summary Row -->
+            <HBox alignment="CENTER" maxWidth="960.0" spacing="20.0">
+               <children>
+                  <VBox alignment="CENTER" spacing="4.0" styleClass="kpi-card" HBox.hgrow="ALWAYS">
+                     <padding>
+                        <Insets bottom="16.0" left="20.0" right="20.0" top="16.0" />
+                     </padding>
+                     <children>
+                        <Label fx:id="readinessScoreLabel" styleClass="kpi-number-accent" text="68%" />
+                        <Label styleClass="kpi-label" text="Current Readiness Score" />
+                     </children>
+                  </VBox>
+
+                  <VBox alignment="CENTER" spacing="4.0" styleClass="kpi-card" HBox.hgrow="ALWAYS">
+                     <padding>
+                        <Insets bottom="16.0" left="20.0" right="20.0" top="16.0" />
+                     </padding>
+                     <children>
+                        <Label fx:id="milestonesDoneLabel" styleClass="kpi-number-success" text="2 / 4 Done" />
+                        <Label styleClass="kpi-label" text="Roadmap Milestones Finished" />
+                     </children>
+                  </VBox>
+
+                  <VBox alignment="CENTER" spacing="4.0" styleClass="kpi-card" HBox.hgrow="ALWAYS">
+                     <padding>
+                        <Insets bottom="16.0" left="20.0" right="20.0" top="16.0" />
+                     </padding>
+                     <children>
+                        <Label fx:id="targetGoalLabel" styleClass="kpi-number" text="85% Target (Q4 2026)" />
+                        <Label styleClass="kpi-label" text="Projected Job-Ready Benchmark" />
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+
+            <!-- Charts Container -->
+            <VBox maxWidth="960.0" spacing="20.0" styleClass="card-pane">
+               <padding>
+                  <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
+               </padding>
+               <children>
+                  <Label styleClass="card-section-title" text="Visual Competency Analytics" />
+
+                  <!-- Charts Grid (Line Chart & Bar Chart) -->
+                  <HBox spacing="20.0">
+                     <children>
+                        <!-- Line Chart: Readiness Trajectory -->
+                        <VBox spacing="8.0" styleClass="chart-box" HBox.hgrow="ALWAYS">
+                           <padding>
+                              <Insets bottom="12.0" left="12.0" right="12.0" top="12.0" />
+                           </padding>
+                           <children>
+                              <Label styleClass="chart-title" text="Readiness Score Trajectory" />
+                              <LineChart fx:id="readinessLineChart" animated="false" legendVisible="true" prefHeight="280.0">
+                                 <xAxis>
+                                    <CategoryAxis fx:id="lineXAxis" label="Timeline" />
+                                 </xAxis>
+                                 <yAxis>
+                                    <NumberAxis fx:id="lineYAxis" label="Score (%)" />
+                                 </yAxis>
+                              </LineChart>
+                           </children>
+                        </VBox>
+
+                        <!-- Bar Chart: Skill Level Comparison -->
+                        <VBox spacing="8.0" styleClass="chart-box" HBox.hgrow="ALWAYS">
+                           <padding>
+                              <Insets bottom="12.0" left="12.0" right="12.0" top="12.0" />
+                           </padding>
+                           <children>
+                              <Label styleClass="chart-title" text="Competency Distribution vs Target" />
+                              <BarChart fx:id="domainBarChart" animated="false" categoryGap="10.0" legendVisible="true" prefHeight="280.0">
+                                 <xAxis>
+                                    <CategoryAxis fx:id="barXAxis" label="Skill" />
+                                 </xAxis>
+                                 <yAxis>
+                                    <NumberAxis fx:id="barYAxis" label="Proficiency Level (1-5)" />
+                                 </yAxis>
+                              </BarChart>
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+
+                  <!-- Bottom Actions -->
+                  <HBox alignment="CENTER_LEFT" spacing="16.0">
+                     <children>
+                        <Button onAction="#handleRestartProfile" styleClass="btn-secondary" text="↺ Edit Profile" />
+                        <Button onAction="#handleBackToRoadmap" styleClass="btn-secondary" text="← Back to Roadmap" />
+                        <HBox HBox.hgrow="ALWAYS" />
+                        <!-- Primary button to re-assess skills navigating back to screen 2 -->
+                        <Button onAction="#handleReassessSkills" styleClass="btn-primary" text="🔄 Re-assess Skills" />
+                     </children>
+                     <VBox.margin>
+                        <Insets top="16.0" />
+                     </VBox.margin>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </content>
+</ScrollPane>

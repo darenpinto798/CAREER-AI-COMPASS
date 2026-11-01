@@ -1,0 +1,1218 @@
+/* ==========================================================================
+   CareerCompass AI — Modern Clean UI Stylesheet
+   Color Palette:
+     - Primary Navy:       #2B2A6B
+     - Primary Navy Dark:  #1F1E52
+     - Primary Navy Hover: #3D3B8E
+     - Accent Lavender:    #EEEFF7
+     - Background Canvas:  #F5F6FC
+     - Card Background:    #FFFFFF
+     - Text Primary:       #1D1E3A
+     - Text Secondary:     #606484
+     - Gap / Warning:      #D84315
+     - Success / Target:   #2E7D32
+   ========================================================================== */
+
+/* Root Window & Canvas */
+.root {
+    -fx-font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    -fx-background-color: #F5F6FC;
+}
+
+.app-root {
+    -fx-background-color: #F5F6FC;
+}
+
+.screen-scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 0;
+}
+
+.screen-scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.screen-content {
+    -fx-background-color: transparent;
+}
+
+/* ==========================================================================
+   Top Navigation Bar & Stepper Breadcrumbs
+   ========================================================================== */
+.nav-container {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent transparent #DCDDEB transparent;
+    -fx-border-width: 0 0 1px 0;
+    -fx-effect: dropshadow(gaussian, rgba(43, 42, 107, 0.05), 8, 0, 0, 2);
+}
+
+.top-bar {
+    -fx-background-color: #FFFFFF;
+}
+
+.header-logo-view {
+    -fx-effect: dropshadow(gaussian, rgba(43, 42, 107, 0.08), 4, 0, 0, 1);
+}
+
+.logo-icon {
+    -fx-font-size: 26px;
+}
+
+.brand-title {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B2A6B;
+}
+
+.brand-subtitle {
+    -fx-font-size: 11px;
+    -fx-text-fill: #757999;
+}
+
+/* Window controls (top-right of header) */
+.window-controls-box {
+    -fx-alignment: center-right;
+    -fx-spacing: 5px;
+    -fx-padding: 0 0 0 8px;
+}
+
+.window-control-btn {
+    -fx-background-color: #F0F2FA;
+    -fx-text-fill: #4B4E6D;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-min-width: 28px;
+    -fx-min-height: 28px;
+    -fx-pref-width: 28px;
+    -fx-pref-height: 28px;
+    -fx-padding: 0;
+    -fx-background-radius: 6px;
+    -fx-border-color: #DCDDEB;
+    -fx-border-radius: 6px;
+    -fx-border-width: 1px;
+    -fx-cursor: hand;
+    -fx-alignment: center;
+}
+
+.window-control-btn:hover {
+    -fx-background-color: #E2E4F4;
+    -fx-border-color: #B4B7D6;
+    -fx-text-fill: #2B2A6B;
+}
+
+.window-control-btn:pressed {
+    -fx-background-color: #D3D6EC;
+    -fx-border-color: #2B2A6B;
+}
+
+.window-control-close:hover {
+    -fx-background-color: #FEE2E2;
+    -fx-border-color: #FCA5A5;
+    -fx-text-fill: #DC2626;
+}
+
+.window-control-close:pressed {
+    -fx-background-color: #FECACA;
+    -fx-border-color: #DC2626;
+    -fx-text-fill: #B91C1C;
+}
+
+.step-button-compact {
+    -fx-padding: 5px 8px;
+    -fx-font-size: 11px;
+}
+
+/* Stepper buttons */
+.step-button {
+    -fx-background-color: transparent;
+    -fx-font-size: 12px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #6E7292;
+    -fx-padding: 6px 12px;
+    -fx-background-radius: 20px;
+    -fx-cursor: hand;
+}
+
+.step-button:hover {
+    -fx-background-color: #EEEFF7;
+    -fx-text-fill: #2B2A6B;
+}
+
+.step-active {
+    -fx-background-color: #2B2A6B;
+    -fx-text-fill: #FFFFFF;
+}
+
+.step-active:hover {
+    -fx-background-color: #3D3B8E;
+    -fx-text-fill: #FFFFFF;
+}
+
+.step-completed {
+    -fx-background-color: #EAEBF6;
+    -fx-text-fill: #2B2A6B;
+    -fx-font-weight: bold;
+}
+
+.step-upcoming {
+    -fx-background-color: transparent;
+    -fx-text-fill: #9CA0BC;
+}
+
+.step-arrow {
+    -fx-text-fill: #C3C6DC;
+    -fx-font-size: 11px;
+}
+
+/* Student info pill (top-right) */
+.student-pill {
+    -fx-background-color: #EEEFF7;
+    -fx-background-radius: 20px;
+    -fx-padding: 6px 14px;
+    -fx-border-color: #D6D8EC;
+    -fx-border-radius: 20px;
+}
+
+.avatar-icon {
+    -fx-font-size: 16px;
+}
+
+.pill-name {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B2A6B;
+}
+
+.pill-role {
+    -fx-font-size: 10px;
+    -fx-text-fill: #6E7292;
+}
+
+/* ==========================================================================
+   Screen Headers & Badges
+   ========================================================================== */
+.header-box {
+    -fx-padding: 0 0 4px 0;
+}
+
+.step-badge {
+    -fx-background-color: #E2E4F4;
+    -fx-text-fill: #2B2A6B;
+    -fx-font-size: 10.5px;
+    -fx-font-weight: bold;
+    -fx-padding: 4px 12px;
+    -fx-background-radius: 12px;
+}
+
+.screen-title {
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B2A6B;
+}
+
+.screen-subtitle {
+    -fx-font-size: 13.5px;
+    -fx-text-fill: #606484;
+}
+
+/* ==========================================================================
+   Card Panes & Containers
+   ========================================================================== */
+.card-pane {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12px;
+    -fx-border-color: #DCDDEB;
+    -fx-border-radius: 12px;
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(gaussian, rgba(43, 42, 107, 0.04), 12, 0, 0, 4);
+}
+
+.card-section-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B2A6B;
+}
+
+/* ==========================================================================
+   Form Controls
+   ========================================================================== */
+.form-label {
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #2B2A6B;
+}
+
+.form-text-field {
+    -fx-background-color: #FAFBFD;
+    -fx-background-radius: 8px;
+    -fx-border-color: #CED0E5;
+    -fx-border-radius: 8px;
+    -fx-padding: 10px 14px;
+    -fx-font-size: 13px;
+    -fx-text-fill: #1D1E3A;
+}
+
+.form-text-field:focused {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #2B2A6B;
+    -fx-border-width: 1.5px;
+}
+
+.form-combo-box {
+    -fx-background-color: #FAFBFD;
+    -fx-background-radius: 8px;
+    -fx-border-color: #CED0E5;
+    -fx-border-radius: 8px;
+    -fx-padding: 4px 6px;
+    -fx-font-size: 13px;
+}
+
+.form-combo-box:focused {
+    -fx-border-color: #2B2A6B;
+    -fx-border-width: 1.5px;
+}
+
+/* ==========================================================================
+   Buttons
+   ========================================================================== */
+.btn-primary {
+    -fx-background-color: #2B2A6B;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 22px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(43, 42, 107, 0.25), 6, 0, 0, 2);
+}
+
+.btn-primary:hover {
+    -fx-background-color: #3D3B8E;
+}
+
+.btn-primary:pressed {
+    -fx-background-color: #1F1E52;
+}
+
+.btn-secondary {
+    -fx-background-color: #EEEFF7;
+    -fx-text-fill: #2B2A6B;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-padding: 10px 20px;
+    -fx-background-radius: 8px;
+    -fx-border-color: #D6D8EC;
+    -fx-border-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #E2E4F4;
+}
+
+.btn-secondary:pressed {
+    -fx-background-color: #D0D2E8;
+}
+
+/* ==========================================================================
+   Banners & Badges
+   ========================================================================== */
+.info-banner {
+    -fx-background-color: #EEEFF7;
+    -fx-background-radius: 10px;
+    -fx-border-color: #D8D9EC;
+    -fx-border-radius: 10px;
+}
+
+.info-banner-icon {
+    -fx-font-size: 20px;
+}
+
+.info-banner-title {
+    -fx-font-size: 12.5px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B2A6B;
+}
+
+.info-banner-text {
+    -fx-font-size: 11.5px;
+    -fx-text-fill: #5E6280;
+}
+
+.category-badge {
+    -fx-background-color: #EEEFF7;
+    -fx-text-fill: #2B2A6B;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 3px 8px;
+    -fx-background-radius: 6px;
+}
+
+.subtle-badge {
+    -fx-background-color: #F0F1F9;
+    -fx-text-fill: #757999;
+    -fx-font-size: 11px;
+    -fx-padding: 3px 8px;
+    -fx-background-radius: 6px;
+}
+
+/* ==========================================================================
+   Skill Assessment Elements
+   ========================================================================== */
+.skill-item-card {
+    -fx-background-color: #FAFBFD;
+    -fx-background-radius: 10px;
+    -fx-border-color: #E3E4F0;
+    -fx-border-radius: 10px;
+}
+
+.skill-item-card:hover {
+    -fx-border-color: #B9BCD9;
+    -fx-background-color: #FFFFFF;
+}
+
+.skill-name-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1D1E3A;
+}
+
+.rating-value-label {
+    -fx-font-size: 12.5px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B2A6B;
+}
+
+.skill-desc-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #6A6E8C;
+}
+
+.proficiency-slider .track {
+    -fx-background-color: #D6D8EB;
+    -fx-pref-height: 6px;
+    -fx-background-radius: 3px;
+}
+
+.proficiency-slider .thumb {
+    -fx-background-color: #2B2A6B;
+    -fx-background-radius: 10px;
+    -fx-pref-width: 18px;
+    -fx-pref-height: 18px;
+    -fx-effect: dropshadow(gaussian, rgba(43, 42, 107, 0.3), 4, 0, 0, 1);
+}
+
+.proficiency-slider .thumb:hover {
+    -fx-background-color: #3D3B8E;
+}
+
+.scale-legend {
+    -fx-padding: 2px 0 0 0;
+}
+
+.legend-item {
+    -fx-font-size: 10px;
+    -fx-text-fill: #8D91AD;
+}
+
+/* ==========================================================================
+   Skill Gap Analysis & KPI Metrics
+   ========================================================================== */
+.kpi-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12px;
+    -fx-border-color: #DCDDEB;
+    -fx-border-radius: 12px;
+    -fx-border-width: 1px;
+}
+
+.kpi-number {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B2A6B;
+}
+
+.kpi-number-warning {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #D84315;
+}
+
+.kpi-number-success {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2E7D32;
+}
+
+.kpi-number-accent {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B2A6B;
+}
+
+.kpi-label {
+    -fx-font-size: 11px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #757999;
+}
+
+.gap-item-card {
+    -fx-background-color: #FAFBFD;
+    -fx-background-radius: 10px;
+    -fx-border-color: #E3E4F0;
+    -fx-border-radius: 10px;
+}
+
+.badge-gap-warning {
+    -fx-background-color: #FBE9E7;
+    -fx-text-fill: #D84315;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 4px 10px;
+    -fx-background-radius: 12px;
+    -fx-border-color: #FFCCBC;
+    -fx-border-radius: 12px;
+}
+
+.badge-gap-met {
+    -fx-background-color: #E8F5E9;
+    -fx-text-fill: #2E7D32;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 4px 10px;
+    -fx-background-radius: 12px;
+    -fx-border-color: #C8E6C9;
+    -fx-border-radius: 12px;
+}
+
+.level-indicator-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #2B2A6B;
+}
+
+.level-sub-label {
+    -fx-font-size: 11px;
+    -fx-text-fill: #6E7292;
+}
+
+/* Progress bars for Gap Screen */
+.progress-bar-gap .track {
+    -fx-background-color: #EEEFF7;
+    -fx-background-radius: 6px;
+}
+
+.progress-bar-gap .bar {
+    -fx-background-color: #E65100;
+    -fx-background-radius: 6px;
+}
+
+.progress-bar-met .track {
+    -fx-background-color: #EEEFF7;
+    -fx-background-radius: 6px;
+}
+
+.progress-bar-met .bar {
+    -fx-background-color: #2E7D32;
+    -fx-background-radius: 6px;
+}
+
+.progress-bar-required .track {
+    -fx-background-color: #EEEFF7;
+    -fx-background-radius: 6px;
+}
+
+.progress-bar-required .bar {
+    -fx-background-color: #2B2A6B;
+    -fx-background-radius: 6px;
+}
+
+/* Legend items in Gap analysis */
+.legend-box {
+    -fx-background-color: #EEEFF7;
+    -fx-padding: 4px 10px;
+    -fx-background-radius: 8px;
+}
+
+.legend-text {
+    -fx-font-size: 11px;
+    -fx-text-fill: #4B4E6D;
+}
+
+.legend-dot-user {
+    -fx-text-fill: #2E7D32;
+    -fx-font-size: 12px;
+}
+
+.legend-dot-gap {
+    -fx-text-fill: #E65100;
+    -fx-font-size: 12px;
+}
+
+.legend-dot-required {
+    -fx-text-fill: #2B2A6B;
+    -fx-font-size: 12px;
+}
+
+/* ==========================================================================
+   Career Readiness Circular Meter
+   ========================================================================== */
+.score-circle-outer {
+    -fx-background-color: #EEEFF7;
+    -fx-background-radius: 100px;
+    -fx-border-color: #2B2A6B;
+    -fx-border-width: 6px;
+    -fx-border-radius: 100px;
+    -fx-effect: dropshadow(gaussian, rgba(43, 42, 107, 0.15), 14, 0, 0, 4);
+}
+
+.score-circle-inner {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 84px;
+}
+
+.score-circle-number {
+    -fx-font-size: 38px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B2A6B;
+}
+
+.score-circle-subtext {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #6E7292;
+}
+
+.tier-badge {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 6px 16px;
+    -fx-background-radius: 14px;
+}
+
+.summary-quote-box {
+    -fx-background-color: #FAFBFD;
+    -fx-background-radius: 10px;
+    -fx-border-color: #DCDDEB;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1px;
+}
+
+.summary-quote-text {
+    -fx-font-size: 13px;
+    -fx-text-fill: #2E3250;
+    -fx-line-spacing: 3px;
+}
+
+.mini-stat-card {
+    -fx-background-color: #FAFBFD;
+    -fx-background-radius: 8px;
+    -fx-border-color: #E2E3F0;
+    -fx-border-radius: 8px;
+}
+
+.mini-stat-val {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B2A6B;
+}
+
+.mini-stat-lbl {
+    -fx-font-size: 10.5px;
+    -fx-text-fill: #757999;
+}
+
+/* ==========================================================================
+   Personalized Roadmap Elements
+   ========================================================================== */
+.roadmap-progress-summary {
+    -fx-background-color: #FAFBFD;
+    -fx-background-radius: 8px;
+    -fx-padding: 12px 16px;
+    -fx-border-color: #E2E3F0;
+    -fx-border-radius: 8px;
+}
+
+.progress-ratio-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B2A6B;
+}
+
+.progress-bar-roadmap .track {
+    -fx-background-color: #EEEFF7;
+    -fx-background-radius: 6px;
+}
+
+.progress-bar-roadmap .bar {
+    -fx-background-color: #2B2A6B;
+    -fx-background-radius: 6px;
+}
+
+.roadmap-card {
+    -fx-background-color: #FAFBFD;
+    -fx-background-radius: 10px;
+    -fx-border-color: #E0E2F0;
+    -fx-border-radius: 10px;
+}
+
+.roadmap-card:hover {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #B9BCD9;
+}
+
+.roadmap-card-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1D1E3A;
+}
+
+.roadmap-checkbox .box {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #2B2A6B;
+    -fx-border-radius: 4px;
+    -fx-background-radius: 4px;
+}
+
+.roadmap-checkbox:selected .mark {
+    -fx-background-color: #2B2A6B;
+}
+
+.roadmap-type-badge {
+    -fx-font-size: 10.5px;
+    -fx-font-weight: bold;
+    -fx-padding: 3px 8px;
+    -fx-background-radius: 6px;
+}
+
+.type-course {
+    -fx-background-color: #E8EAF6;
+    -fx-text-fill: #283593;
+}
+
+.type-certification {
+    -fx-background-color: #EDE7F6;
+    -fx-text-fill: #4527A0;
+}
+
+.type-project {
+    -fx-background-color: #E0F2F1;
+    -fx-text-fill: #00695C;
+}
+
+.roadmap-desc-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #5E6280;
+}
+
+.roadmap-meta-label {
+    -fx-font-size: 11px;
+    -fx-text-fill: #757999;
+}
+
+/* ==========================================================================
+   Progress Dashboard & Charts
+   ========================================================================== */
+.chart-box {
+    -fx-background-color: #FAFBFD;
+    -fx-background-radius: 10px;
+    -fx-border-color: #E2E3F0;
+    -fx-border-radius: 10px;
+}
+
+.chart-title {
+    -fx-font-size: 13.5px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B2A6B;
+    -fx-padding: 4px 8px 0 8px;
+}
+
+/* JavaFX Chart Styling */
+.chart-plot-background {
+    -fx-background-color: #FFFFFF;
+}
+
+.chart-vertical-grid-lines {
+    -fx-stroke: #F0F1F8;
+}
+
+.chart-horizontal-grid-lines {
+    -fx-stroke: #F0F1F8;
+}
+
+.axis {
+    -fx-tick-label-font-size: 10px;
+    -fx-tick-label-fill: #606484;
+}
+
+.axis-label {
+    -fx-font-size: 11px;
+    -fx-text-fill: #2B2A6B;
+    -fx-font-weight: 600;
+}
+
+/* Line chart series styling */
+.default-color0.chart-series-line {
+    -fx-stroke: #2B2A6B;
+    -fx-stroke-width: 2.5px;
+}
+.default-color0.chart-line-symbol {
+    -fx-background-color: #2B2A6B, #FFFFFF;
+    -fx-background-radius: 5px;
+    -fx-padding: 4px;
+}
+
+.default-color1.chart-series-line {
+    -fx-stroke: #4CAF50;
+    -fx-stroke-dash-array: 6 4;
+    -fx-stroke-width: 2.5px;
+}
+.default-color1.chart-line-symbol {
+    -fx-background-color: #4CAF50, #FFFFFF;
+    -fx-background-radius: 5px;
+    -fx-padding: 4px;
+}
+
+/* Bar chart series styling */
+.default-color0.chart-bar {
+    -fx-bar-fill: #2B2A6B;
+}
+
+.default-color1.chart-bar {
+    -fx-bar-fill: #9FA8DA;
+}
+
+/* ==========================================================================
+   Objective Quiz & Dynamic Option Styles
+   ========================================================================== */
+.quiz-counter-label {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B2A6B;
+}
+
+.quiz-question-box {
+    -fx-background-color: #FAFBFD;
+    -fx-background-radius: 10px;
+    -fx-border-color: #E2E3F0;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1px;
+}
+
+.quiz-question-text {
+    -fx-font-size: 15px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #1D1E3A;
+    -fx-line-spacing: 4px;
+}
+
+.quiz-option-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10px;
+    -fx-border-color: #DCDDEB;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1.5px;
+    -fx-cursor: hand;
+}
+
+.quiz-option-card:hover {
+    -fx-border-color: #2B2A6B;
+    -fx-background-color: #F7F7FD;
+}
+
+.quiz-option-selected {
+    -fx-background-color: #EEEFF7;
+    -fx-border-color: #2B2A6B;
+    -fx-border-width: 2px;
+}
+
+.option-letter-badge {
+    -fx-background-color: #EEEFF7;
+    -fx-text-fill: #2B2A6B;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 6px 12px;
+    -fx-background-radius: 8px;
+    -fx-min-width: 32px;
+    -fx-alignment: center;
+}
+
+.badge-selected {
+    -fx-background-color: #2B2A6B;
+    -fx-text-fill: #FFFFFF;
+}
+
+.option-text-label {
+    -fx-font-size: 13.5px;
+    -fx-text-fill: #1D1E3A;
+}
+
+.quiz-validation-alert {
+    -fx-background-color: #FFEBEE;
+    -fx-text-fill: #C62828;
+    -fx-padding: 10px 16px;
+    -fx-background-radius: 8px;
+    -fx-font-size: 12.5px;
+    -fx-font-weight: bold;
+    -fx-border-color: #FFCDD2;
+    -fx-border-radius: 8px;
+}
+
+.btn-finish {
+    -fx-background-color: #2E7D32;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 10px 22px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(46, 125, 50, 0.3), 6, 0, 0, 2);
+}
+
+.btn-finish:hover {
+    -fx-background-color: #388E3C;
+}
+
+.btn-finish:pressed {
+    -fx-background-color: #1B5E20;
+}
+
+.difficulty-badge {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 3px 8px;
+    -fx-background-radius: 6px;
+}
+
+.skill-result-card {
+    -fx-background-color: #FAFBFD;
+    -fx-background-radius: 10px;
+    -fx-border-color: #E3E4F0;
+    -fx-border-radius: 10px;
+}
+
+.skill-score-text {
+    -fx-font-size: 12.5px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B2A6B;
+}
+
+/* ==========================================================================
+   Personalized Roadmap & Multi-Month Stage Styles
+   ========================================================================== */
+.status-mastered {
+    -fx-background-color: #E8F5E9;
+    -fx-text-fill: #2E7D32;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 4px 10px;
+    -fx-background-radius: 12px;
+}
+
+.status-developing {
+    -fx-background-color: #FFF3E0;
+    -fx-text-fill: #E65100;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 4px 10px;
+    -fx-background-radius: 12px;
+}
+
+.status-priority-gap {
+    -fx-background-color: #FFEBEE;
+    -fx-text-fill: #C62828;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 4px 10px;
+    -fx-background-radius: 12px;
+}
+
+.stage-month-header {
+    -fx-background-color: #2B2A6B;
+    -fx-background-radius: 8px;
+    -fx-padding: 10px 18px;
+}
+
+.stage-month-title {
+    -fx-font-size: 13.5px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+}
+
+.stage-month-badge {
+    -fx-background-color: #3D3B8E;
+    -fx-text-fill: #EEEFF7;
+    -fx-font-size: 10.5px;
+    -fx-font-weight: bold;
+    -fx-padding: 3px 8px;
+    -fx-background-radius: 6px;
+}
+
+.milestone-box-ready {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10px;
+    -fx-border-color: #DCDDEB;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(gaussian, rgba(43, 42, 107, 0.04), 8, 0, 0, 2);
+}
+
+.milestone-box-locked {
+    -fx-background-color: #FAFBFD;
+    -fx-background-radius: 10px;
+    -fx-border-color: #D1D4E8;
+    -fx-border-radius: 10px;
+    -fx-border-style: dashed;
+    -fx-border-width: 1.5px;
+}
+
+.week-item-card {
+    -fx-background-color: #FAFBFD;
+    -fx-background-radius: 8px;
+    -fx-border-color: #E2E3F0;
+    -fx-border-radius: 8px;
+    -fx-padding: 10px 14px;
+}
+
+.week-badge {
+    -fx-background-color: #EEEFF7;
+    -fx-text-fill: #2B2A6B;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 2px 8px;
+    -fx-background-radius: 6px;
+}
+
+.deliverable-card {
+    -fx-background-color: #F4FBF7;
+    -fx-background-radius: 8px;
+    -fx-border-color: #C8E6C9;
+    -fx-border-radius: 8px;
+    -fx-padding: 12px 16px;
+}
+
+.deliverable-title {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2E7D32;
+}
+
+.mastered-exempt-box {
+    -fx-background-color: #F8FBF9;
+    -fx-background-radius: 10px;
+    -fx-border-color: #C8E6C9;
+    -fx-border-radius: 10px;
+    -fx-padding: 16px 20px;
+}
+
+.summary-stat-box {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10px;
+    -fx-border-color: #DCDDEB;
+    -fx-border-radius: 10px;
+    -fx-padding: 12px 18px;
+    -fx-alignment: center;
+}
+
+.summary-stat-number {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2B2A6B;
+}
+
+.summary-stat-label {
+    -fx-font-size: 11px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #606484;
+}
+
+
+/* ==========================================================================
+   Weekly Learning Assessments, Reminders, Courses & Certifications
+   ========================================================================== */
+.weekly-reminder-banner {
+    -fx-background-radius: 10px;
+    -fx-padding: 14px 18px;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1.5px;
+}
+
+.weekly-reminder-alert {
+    -fx-background-color: #FFF8E1;
+    -fx-border-color: #FFE082;
+}
+
+.weekly-reminder-active {
+    -fx-background-color: #EEF2FF;
+    -fx-border-color: #C7D2FE;
+}
+
+.weekly-reminder-completed {
+    -fx-background-color: #F0FDF4;
+    -fx-border-color: #BBF7D0;
+}
+
+.btn-take-test {
+    -fx-background-color: #2B2A6B;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 11.5px;
+    -fx-font-weight: bold;
+    -fx-padding: 6px 14px;
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+}
+
+.btn-take-test:hover {
+    -fx-background-color: #3D3B8E;
+}
+
+.btn-open-link {
+    -fx-background-color: #EEEFF7;
+    -fx-text-fill: #2B2A6B;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 5px 12px;
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+}
+
+.btn-open-link:hover {
+    -fx-background-color: #DCDDEB;
+    -fx-text-fill: #1D1E3A;
+}
+
+.recommendation-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10px;
+    -fx-border-color: #E2E3F0;
+    -fx-border-radius: 10px;
+    -fx-padding: 14px 16px;
+    -fx-effect: dropshadow(gaussian, rgba(43, 42, 107, 0.03), 6, 0, 0, 2);
+}
+
+.recommendation-card:hover {
+    -fx-border-color: #C7C9E2;
+}
+
+.badge-level-beginner {
+    -fx-background-color: #E0F2FE;
+    -fx-text-fill: #0369A1;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-padding: 2px 8px;
+    -fx-background-radius: 6px;
+}
+
+.badge-level-intermediate {
+    -fx-background-color: #FEF3C7;
+    -fx-text-fill: #B45309;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-padding: 2px 8px;
+    -fx-background-radius: 6px;
+}
+
+.badge-level-advanced {
+    -fx-background-color: #EDE9FE;
+    -fx-text-fill: #6D28D9;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-padding: 2px 8px;
+    -fx-background-radius: 6px;
+}
+
+.badge-provider {
+    -fx-background-color: #F1F5F9;
+    -fx-text-fill: #475569;
+    -fx-font-size: 10.5px;
+    -fx-font-weight: 600;
+    -fx-padding: 2px 7px;
+    -fx-background-radius: 4px;
+}
+
+/* ==========================================================================
+   Weekly Learning Assessment Modal Radio Button & Option Styling
+   ========================================================================== */
+.dialog-pane {
+    -fx-background-color: #FFFFFF;
+}
+
+.dialog-pane > .content {
+    -fx-background-color: #FFFFFF;
+}
+
+.assessment-radio-option {
+    -fx-text-fill: #1D1E3A;
+    -fx-font-size: 12.5px;
+    -fx-font-weight: 500;
+    -fx-padding: 7px 12px;
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 6px;
+    -fx-border-color: #E2E3F0;
+    -fx-border-radius: 6px;
+    -fx-border-width: 1px;
+    -fx-cursor: hand;
+}
+
+.assessment-radio-option .text {
+    -fx-fill: #1D1E3A;
+}
+
+.assessment-radio-option:hover {
+    -fx-background-color: #EEEFF7;
+    -fx-border-color: #B4B7D6;
+    -fx-text-fill: #2B2A6B;
+}
+
+.assessment-radio-option:hover .text {
+    -fx-fill: #2B2A6B;
+}
+
+.assessment-radio-option:selected {
+    -fx-background-color: #EBEBF8;
+    -fx-border-color: #2B2A6B;
+    -fx-text-fill: #1F1E52;
+    -fx-font-weight: bold;
+}
+
+.assessment-radio-option:selected .text {
+    -fx-fill: #1F1E52;
+}
+
+/* Radio button circle indicator styling */
+.assessment-radio-option > .radio,
+.radio-button > .radio {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #9CA0BC;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-border-width: 1.5px;
+    -fx-padding: 3px;
+}
+
+.assessment-radio-option:selected > .radio,
+.radio-button:selected > .radio {
+    -fx-border-color: #2B2A6B;
+    -fx-background-color: #FFFFFF;
+}
+
+.assessment-radio-option:selected > .radio > .dot,
+.radio-button:selected > .radio > .dot {
+    -fx-background-color: #2B2A6B;
+    -fx-background-radius: 5px;
+    -fx-padding: 4px;
+}
+
+/* Global fallback for all radio buttons in dialogs */
+.dialog-pane .radio-button,
+.radio-button {
+    -fx-text-fill: #1D1E3A;
+}
+
+.dialog-pane .radio-button .text,
+.radio-button .text {
+    -fx-fill: #1D1E3A;
+}
+

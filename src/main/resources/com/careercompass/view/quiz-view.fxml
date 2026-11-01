@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<ScrollPane fitToWidth="true" styleClass="screen-scroll-pane" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.careercompass.controller.QuizController">
+   <content>
+      <VBox alignment="TOP_CENTER" spacing="20.0" styleClass="screen-content">
+         <padding>
+            <Insets bottom="36.0" left="48.0" right="48.0" top="24.0" />
+         </padding>
+         <children>
+            <!-- Header Section -->
+            <VBox alignment="CENTER" spacing="6.0" styleClass="header-box">
+               <children>
+                  <Label styleClass="step-badge" text="STEP 2 OF 5 • OBJECTIVE SKILL ASSESSMENT" />
+                  <Label fx:id="careerTrackLabel" styleClass="screen-title" text="Career Assessment Quiz" />
+                  <Label fx:id="candidateSubLabel" styleClass="screen-subtitle" text="Demonstrate your knowledge across key competency domains (20 Questions)." />
+               </children>
+            </VBox>
+
+            <!-- Quiz Main Card -->
+            <VBox maxWidth="820.0" spacing="18.0" styleClass="card-pane">
+               <padding>
+                  <Insets bottom="28.0" left="32.0" right="32.0" top="28.0" />
+               </padding>
+               <children>
+                  <!-- Progress Bar and Counter -->
+                  <VBox spacing="6.0">
+                     <children>
+                        <HBox alignment="CENTER_LEFT">
+                           <children>
+                              <Label fx:id="questionCounterLabel" styleClass="quiz-counter-label" text="Question 1 of 20" />
+                              <HBox HBox.hgrow="ALWAYS" />
+                              <HBox alignment="CENTER" spacing="8.0">
+                                 <children>
+                                    <Label fx:id="skillTagLabel" styleClass="category-badge" text="Networking" />
+                                    <Label fx:id="difficultyTagLabel" styleClass="difficulty-badge" text="Medium" />
+                                 </children>
+                              </HBox>
+                           </children>
+                        </HBox>
+                        <ProgressBar fx:id="quizProgressBar" maxWidth="1.7976931348623157E308" prefHeight="10.0" progress="0.05" styleClass="progress-bar-roadmap" />
+                     </children>
+                  </VBox>
+
+                  <!-- Question Text Box -->
+                  <VBox styleClass="quiz-question-box">
+                     <padding>
+                        <Insets bottom="16.0" left="18.0" right="18.0" top="16.0" />
+                     </padding>
+                     <children>
+                        <Label fx:id="questionTextLabel" styleClass="quiz-question-text" text="Loading question..." wrapText="true" />
+                     </children>
+                  </VBox>
+
+                  <!-- 4 Answer Choices Container -->
+                  <VBox fx:id="optionsContainer" spacing="12.0" />
+
+                  <!-- Validation / Alert Message -->
+                  <Label fx:id="validationMessageLabel" managed="false" styleClass="quiz-validation-alert" text="" visible="false" wrapText="true" />
+
+                  <!-- Navigation Buttons -->
+                  <HBox alignment="CENTER_RIGHT" spacing="16.0">
+                     <children>
+                        <Button fx:id="prevButton" onAction="#handlePrevious" styleClass="btn-secondary" text="← Previous" />
+                        <HBox HBox.hgrow="ALWAYS" />
+                        <Button fx:id="nextButton" onAction="#handleNext" styleClass="btn-primary" text="Next Question  →" />
+                        <Button fx:id="finishButton" managed="false" onAction="#handleFinish" styleClass="btn-finish" text="Finish Assessment  ✓" visible="false" />
+                     </children>
+                     <VBox.margin>
+                        <Insets top="8.0" />
+                     </VBox.margin>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </content>
+</ScrollPane>
